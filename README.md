@@ -1,5 +1,7 @@
 ## Hi there 👋
+B.S. in Cybersecurity | CompTIA Security+ (in progress) | Building hands-on labs in defense and networking
 
+I'm working toward my CompTIA Security+ and using this space to document the hands-on projects I build along the way. The goal is to turn what I study into skills I can actually demonstrate: configuring tools, finding problems, and writing up what I learn.
 <!--
 **tranquil-walk/tranquil-walk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
